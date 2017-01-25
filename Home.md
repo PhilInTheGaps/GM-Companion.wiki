@@ -9,6 +9,8 @@ Also, the Linux version currently does not support locally hosted files, it will
 The RPGMSPlayer is easy to set up:
 
 1. Download the .jar from the git
+
+####Local files
 2. In the same folder you downloaded the .jar into, create new folders in an order that looks like this:
 
  * Music
@@ -26,3 +28,17 @@ The RPGMSPlayer is easy to set up:
 The music and sounds folders have to be named "Music" and "Sounds".
 
 All the other folder names are not important.
+
+####Server hosted files
+
+You can host your files on a html server.
+
+1. In the HTML folder, or a sub-folder, put your files in the correct structure as shown above.
+
+2. Simply type your IP or domain into the text field at the top-right of the program:
+
+   `http://yourserverdomain.com/some_folder/`
+
+3. Click on "Set URL", then "Use Server Files" and when you are ready, click "Update".
+
+4. Your uploaded files should appear on screen.
