@@ -12,13 +12,17 @@ The RPGMSPlayer is easy to set up:
 2. In the same folder you downloaded the .jar into, create new folders in an order that looks like this:
 
  * Music
-   * ScenarioName1
+   * Scenario1
      * Situation1
       * Situation2
        * Situation3
-    * ScenarioName2
+    * Scenario2
       * Situation1
        * Situation2
  * Sounds
    * Situation1
     * Situation2
+
+The music and sounds folders have to be named "Music" and "Sounds".
+
+All the other folder names are not important.
