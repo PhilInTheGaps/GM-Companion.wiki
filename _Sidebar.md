@@ -1,0 +1,1 @@
+[Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)
