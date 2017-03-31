@@ -1,1 +1,1 @@
-RPG Music and Sound Player.
+GM-Companion Wiki
