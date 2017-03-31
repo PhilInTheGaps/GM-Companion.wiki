@@ -1,0 +1,1 @@
+This page is about using resources to customize the "GM-Companion".
