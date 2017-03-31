@@ -1,3 +1,5 @@
+**[Home](https://github.com/PhilInTheGaps/GM-Companion/wiki)**
+
 **[Music](https://github.com/PhilInTheGaps/GM-Companion/wiki/Music)**  
 **[Sounds](https://github.com/PhilInTheGaps/GM-Companion/wiki/Sounds)**  
 **[Maps](https://github.com/PhilInTheGaps/GM-Companion/wiki/Maps)**  
