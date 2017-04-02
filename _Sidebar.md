@@ -6,5 +6,6 @@
 **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
 **[Databases](https://github.com/PhilInTheGaps/GM-Companion/wiki/Databases)**  
 **[Resources](https://github.com/PhilInTheGaps/GM-Companion/wiki/Resources)**  
+**[Servers](https://github.com/PhilInTheGaps/GM-Companion/wiki/Servers)**  
 
 **[Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)**
