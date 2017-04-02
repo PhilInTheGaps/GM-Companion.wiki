@@ -8,7 +8,7 @@ ___
 
 **Setup**
 
-Inside your sound folder create another one and name it for example _Fantasy_. You can create as many as you want, they are your basic scenarios. For example you can have _Fantasy_, _Science_Fiction_, Old-West, etc.  
+Inside your sound folder create another one and name it for example _Fantasy_. You can create as many as you want, they are your basic scenarios. For example you can have _Fantasy_, _Science_Fiction_, _Old-West_, etc.  
 It is recommended to not use spaces for folder names, instead use underscores (_). They will be shown as spaces inside the program.
 
 Inside your scenario folder create anoter one for a situation (Like _Battle_).  
