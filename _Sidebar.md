@@ -2,24 +2,25 @@
 
 **[Installation](https://github.com/PhilInTheGaps/GM-Companion/wiki/Installation)**  
 
-**Music**  
-* **[Music](https://github.com/PhilInTheGaps/GM-Companion/wiki/Music)**  
-* **[Webradio](https://github.com/PhilInTheGaps/GM-Companion/wiki/Webradio)**  
+**Features:**
+* **Music**  
+  * **[Music](https://github.com/PhilInTheGaps/GM-Companion/wiki/Music)**  
+  * **[Webradio](https://github.com/PhilInTheGaps/GM-Companion/wiki/Webradio)** 
 
-**[Sounds](https://github.com/PhilInTheGaps/GM-Companion/wiki/Sounds)**  
+* **[Sounds](https://github.com/PhilInTheGaps/GM-Companion/wiki/Sounds)**  
 
-**GM-Help**
-* **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
-* **[NameGenerator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
-* **[Characters](https://github.com/PhilInTheGaps/GM-Companion/wiki/Characters)**  
+* **GM-Help**
+  * **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
+  * **[NameGenerator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
+  * **[Characters](https://github.com/PhilInTheGaps/GM-Companion/wiki/Characters)**  
 
-**[Maps](https://github.com/PhilInTheGaps/GM-Companion/wiki/Maps)**  
+* **[Maps](https://github.com/PhilInTheGaps/GM-Companion/wiki/Maps)**  
 
-**[Resources](https://github.com/PhilInTheGaps/GM-Companion/wiki/Resources)**  
+* **[Resources](https://github.com/PhilInTheGaps/GM-Companion/wiki/Resources)**  
 
-Outdated:
-* [(Databases)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Databases)  
-* [(Servers)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Servers)  
+* Outdated:
+  * [(Databases)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Databases)  
+  * [(Servers)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Servers)  
 
 
 **[Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)**
