@@ -1,11 +1,17 @@
 # Welcome to the "GM-Companion Wiki"!
 
-The "GM-Companion" is a program designed to assist the gamemaster of a pen&paper session.
-It can be used to play music and sounds according to the situation the characters find themselves in.
+The "GM-Companion" is a tool for the gamemaster of a tabletop rpg session.
 
-Other features are:
- - Rolling different dice (Example: 3D20+5)
- - Showing game maps
- - Showing a database (Can be used for PC or NPC databases)
+**[Official Website](https://philinthegaps.github.io/GM-Companion/)**
+
+**Features:**
+* Playing music and sounds according to the situation
+* Playing music from a webradio
+* Dice rolling
+* Name Generator
+* Character Overview
+* Map viewer
+
+[Upcoming Features](https://github.com/PhilInTheGaps/GM-Companion/wiki/upcoming)
 
 For more detailed information, please use the sidebar.
