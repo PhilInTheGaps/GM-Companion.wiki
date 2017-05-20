@@ -20,3 +20,9 @@ Unpauses the stream.
 
 **Pause**  
 Pauses the stream.
+
+---
+
+**Metadata**  
+Even though metadata information for music is supported, it is not for webradios.  
+As it turns out, it is trickier to implement as Qt does not seem to catch the metadata.  Maybe support for it will be added in the future using a third party library.
