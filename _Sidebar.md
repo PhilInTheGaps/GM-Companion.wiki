@@ -11,7 +11,7 @@
 
 * **GM-Help**
   * **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
-  * **[NameGenerator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
+  * **[Name Generator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
   * **[Characters](https://github.com/PhilInTheGaps/GM-Companion/wiki/Characters)**  
 
 * **[Maps](https://github.com/PhilInTheGaps/GM-Companion/wiki/Maps)**  
