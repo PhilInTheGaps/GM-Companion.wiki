@@ -18,6 +18,8 @@
 
 * **[Resources](https://github.com/PhilInTheGaps/GM-Companion/wiki/Resources)**  
 
+* **[Options](https://github.com/PhilInTheGaps/GM-Companion/wiki/Options)**
+
 * Outdated:
   * [(Databases)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Databases)  
   * [(Servers)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Servers)  
