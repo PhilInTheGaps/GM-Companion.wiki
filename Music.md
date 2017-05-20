@@ -47,7 +47,7 @@ Replays the current song from the beginning.
 **Next**  
 Skips to the next song.
 
-**Shuffle**
+**Shuffle**  
 _Since Beta 3.0_  
 Active by default. If active, the next song is randomly selected.  
 
