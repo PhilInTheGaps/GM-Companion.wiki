@@ -5,7 +5,20 @@ Windows:
 For Windows you can choose either an installer or a zip file. If you choose the installer, just follow the instructions and you should be ready to go. When choosing the archive, you simply have to unpack everything and start the programm by executing GM-Companion.exe  
 
 GNU/Linux:  
-_Instructions coming soon_
+Currently there are two options: downloading the .deb package or adding the gm-companion repository to install it from there. The second option also lets you update the program automaticaly.
+
+_Via the .deb package:_  
+Download the package and use your favorite package manager to install it. Done.
+
+_Via the repository:_  
+Open a terminal and type  
+`sudo add-apt-repository ppa:rophil/gm-companion`  
+to add the repository to your system.  
+Then update the list of available software by typing  
+`sudo apt-get update`  
+and when it's done type  
+`sudo apt-get install gm-companion`  
+to install the program.
 
 **Beta 2.9.1 and earlier:**
 
