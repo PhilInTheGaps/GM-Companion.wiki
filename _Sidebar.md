@@ -3,24 +3,25 @@
 **[Installation](https://github.com/PhilInTheGaps/GM-Companion/wiki/Installation)**  
 
 **Features:**
-* **Music**  
-  * **[Music](https://github.com/PhilInTheGaps/GM-Companion/wiki/Music)**  
-  * **[Webradio](https://github.com/PhilInTheGaps/GM-Companion/wiki/Webradio)** 
-
+* **[Music](https://github.com/PhilInTheGaps/GM-Companion/wiki/Music)**  
+* **[Webradio](https://github.com/PhilInTheGaps/GM-Companion/wiki/Webradio)** 
 * **[Sounds](https://github.com/PhilInTheGaps/GM-Companion/wiki/Sounds)**  
-
-* **GM-Help**
-  * **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
-  * **[Name Generator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
-  * **[Characters](https://github.com/PhilInTheGaps/GM-Companion/wiki/Characters)**  
-
 * **[Maps](https://github.com/PhilInTheGaps/GM-Companion/wiki/Maps)**  
+* **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
+* **[Name Generator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
+* **[Characters](https://github.com/PhilInTheGaps/GM-Companion/wiki/Characters)**  
+* **[Notes](https://github.com/PhilInTheGaps/GM-Companion/wiki/Notes)**  
+* **[Unit Converter](https://github.com/PhilInTheGaps/GM-Companion/wiki/UnitConverter)**  
 
-* **[Resources](https://github.com/PhilInTheGaps/GM-Companion/wiki/Resources)**  
+**[Addons](https://github.com/PhilInTheGaps/GM-Companion/wiki/Addons)**  
+* **[DSA5](https://github.com/PhilInTheGaps/GM-Companion/wiki/DSA5)**  
+* **[SIFRP](https://github.com/PhilInTheGaps/GM-Companion/wiki/SIFRP)**  
 
-* **[Options](https://github.com/PhilInTheGaps/GM-Companion/wiki/Options)**
+**[Resources](https://github.com/PhilInTheGaps/GM-Companion/wiki/Resources)**  
 
-* Outdated:
+**[Options](https://github.com/PhilInTheGaps/GM-Companion/wiki/Options)**
+
+**Outdated:**
   * [(Databases)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Databases)  
   * [(Servers)](https://github.com/PhilInTheGaps/GM-Companion/wiki/Servers)  
 
