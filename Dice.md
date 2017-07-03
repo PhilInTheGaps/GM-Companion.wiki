@@ -18,6 +18,10 @@ dice | roll | result
 2D6 | 5 | 11
 1D6 | 6 | 6
 
+**Custom Dice:**  
+The "Add Die" button lets you add a die with the amount of sides specified through the spin box.  
+"Rest Dice" removes all your custom dice.
+
 ---
 
 **Beta 2.9.1 and earlier:**  
