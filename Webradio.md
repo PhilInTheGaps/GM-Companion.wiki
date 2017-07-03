@@ -4,12 +4,21 @@ _This feature is still under development and subject to change._
 
 ---
 
-Currently there are only two supported webradios:  
+Currently there are only two webradios configured by default:  
 [Radio Rivendell](https://www.radiorivendell.com/) and [MMORPG Radio](http://mmorpg-radio.de/).  
-Support for more radios and a feature to be able to add radios by yourself are planned for the future.
 
-To start streaming music from a radio simply hit a "Play" button at the "Webradio" page.  
-The "Reload" button refreshes the stream.
+To start streaming music from a radio select it through the combo box and hit "Play".  
+
+---
+
+**Adding Radio Stations**  
+
+1. Set the name of the radio station
+2. Paste the URL to the mp3 stream (Playlist formats like m3u are currently not supported but it is on my ToDo list)
+3. (optional) Enter a description
+4. Press "Add Radio"
+
+You should now be able to select your newly added radio station through the combo box.
 
 ---
 
