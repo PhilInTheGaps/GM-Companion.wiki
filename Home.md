@@ -11,6 +11,9 @@ The "GM-Companion" is a tool for the gamemaster of a tabletop rpg session.
 * Name Generator
 * Character Overview
 * Map viewer
+* Notes
+* Unit Converter
+* Addons for specific RPG systems
 
 [Upcoming Features](https://github.com/PhilInTheGaps/GM-Companion/wiki/upcoming)
 
