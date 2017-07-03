@@ -26,6 +26,8 @@ ___
 
 The song list becomes visible when a situation button is clicked. The list shows every song in the selected folder. Double clicking a song in the list makes it the currently played one.
 
+Since Beta 3.1 it is also possible to disable the song list. Changing to a specific song is also possible via the title combo box.
+
 ___
 
 **Playing music from multiple situations**
