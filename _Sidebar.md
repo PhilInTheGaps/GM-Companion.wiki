@@ -8,7 +8,7 @@
 * **[Sounds](https://github.com/PhilInTheGaps/GM-Companion/wiki/Sounds)**  
 * **[Maps](https://github.com/PhilInTheGaps/GM-Companion/wiki/Maps)**  
 * **[Dice](https://github.com/PhilInTheGaps/GM-Companion/wiki/Dice)**  
-* **[Name Generator](https://github.com/PhilInTheGaps/GM-Companion/wiki/NameGenerator)**  
+* **[Name Generator](https://github.com/PhilInTheGaps/GM-Companion/wiki/Name-Generator)**  
 * **[Characters](https://github.com/PhilInTheGaps/GM-Companion/wiki/Characters)**  
 * **[Notes](https://github.com/PhilInTheGaps/GM-Companion/wiki/Notes)**  
 * **[Unit Converter](https://github.com/PhilInTheGaps/GM-Companion/wiki/UnitConverter)**  
