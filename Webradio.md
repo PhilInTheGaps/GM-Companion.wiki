@@ -11,7 +11,7 @@ To start streaming music from a radio select it through the combo box and hit "P
 
 ---
 
-**Adding Radio Stations**  
+## Adding Radio Stations  
 
 1. Set the name of the radio station
 2. Paste the URL to the mp3 stream (Playlist formats like m3u are currently not supported but it is on my ToDo list)
@@ -22,16 +22,16 @@ You should now be able to select your newly added radio station through the comb
 
 ---
 
-**Radio Controls**  
+## Radio Controls  
 
-**Play**  
+### Play  
 Unpauses the stream.
 
-**Pause**  
+### Pause  
 Pauses the stream.
 
 ---
 
-**Metadata**  
+## Metadata  
 Even though metadata information for music is supported, it is not for webradios.  
 As it turns out, it is trickier to implement as Qt does not seem to catch the metadata.  Maybe support for it will be added in the future using a third party library.
