@@ -1,4 +1,4 @@
-**Usage**
+## Usage
 
 As the name suggests, the "Name Generator" lets you generate some names for characters.
 
@@ -8,7 +8,7 @@ Done.
 
 To generate new names click the button again.
 
-**Custom Names**
+## Custom Names
 
 The name generator works by selecting a random one from a list of names and combining it with a last name that is also randomly selected.
 
@@ -33,7 +33,7 @@ If you want to add female names or surnames do so in a similar fashion.
 
 If you add names for a culture that does not use surnames or is female only or something similar, delete the unused files.
 
-**Names in Addons**
+## Names in Addons
 
 Addons can add their own category of names if they are enabled in the options.  
 Addon names are not located in the _names_ folder but instead in the addon folder.  
