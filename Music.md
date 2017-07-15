@@ -10,6 +10,7 @@ Currently the only supported music formats are _.mp3_ and _.wav_.
 [Setup](#setup)  
 [Song List](#song-list)  
 [Multiple Situations](#playing-music-from-multiple-situations)  
+[Grouping Situations](#grouping-situations) 
 [Controls](#music-controls)  
 [Options](#music-options)  
 
@@ -51,7 +52,7 @@ Situations can be grouped together in the options menu.
 Open the menu, head to the "Music" tab and select the scenario you want to add a group to.  
 Write the name of your new group into the line edit and click "Add Group".  
 Select it through the groups spinbox and click "Select folder(s) to add".  
-This opens a new window where you can select all the scenario folders you want to add to the group.  
+This opens a new window where you can select all the situation folders you want to add to the group.  
 When you are done, click "Save Folders".
 ___
 
