@@ -15,6 +15,10 @@ The "GM-Companion" is a tool for the gamemaster of a tabletop rpg session.
 * Unit Converter
 * Addons for specific RPG systems
 
-[Upcoming Features](https://github.com/PhilInTheGaps/GM-Companion/wiki/upcoming)
+[Upcoming Features](https://github.com/PhilInTheGaps/GM-Companion/wiki/upcoming)  
+
+[Changelog](https://github.com/PhilInTheGaps/GM-Companion/wiki/changelog)  
+
+[Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)
 
 For more detailed information, please use the sidebar.
