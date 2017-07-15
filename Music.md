@@ -1,5 +1,3 @@
-# Music 
-
 This page is about setting up and playing music.
 
 To be able to play music you have to create a folder in which you store your music files in.  
