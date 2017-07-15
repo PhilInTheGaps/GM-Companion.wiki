@@ -10,7 +10,7 @@ Currently the only supported music formats are _.mp3_ and _.wav_.
 [Setup](#setup)  
 [Song List](#song-list)  
 [Multiple Situations](#playing-music-from-multiple-situations)  
-[Grouping Situations](#grouping-situations) 
+[Grouping Situations](#grouping-situations)  
 [Controls](#music-controls)  
 [Options](#music-options)  
 
