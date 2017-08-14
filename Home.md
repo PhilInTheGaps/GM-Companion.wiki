@@ -2,7 +2,7 @@
 
 The "GM-Companion" is a tool for the gamemaster of a tabletop rpg session.
 
-**[Official Website](https://philinthegaps.github.io/GM-Companion/)**
+**[Official Website](https://gm-companion.github.io)**
 
 **Features:**
 * Playing music and sounds according to the situation
