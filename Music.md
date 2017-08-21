@@ -1,5 +1,7 @@
 This page is about setting up and playing music.
 
+_**This page is outdated! The newer version can be found [here](https://github.com/PhilInTheGaps/GM-Companion/wiki/Audio-Tool)!**_
+
 To be able to play music you have to create a folder in which you store your music files in.  
 Select the folder using the options menu. Click _Set Music Folder_ and use the directory chooser to select it.  
 Currently the only supported music formats are _.mp3_ and _.wav_.
