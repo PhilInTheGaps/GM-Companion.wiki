@@ -1,5 +1,7 @@
 This page is about setting up and playing sounds.
 
+_**This page is outdated! The newer version can be found [here](https://github.com/PhilInTheGaps/GM-Companion/wiki/Audio-Tool)!**_
+
 To be able to play sounds you have to create a folder in which you store your sound files in.  
 Select the folder using the options menu. Click _Set Sound Folder_ and use the directory chooser to select it.  
 Currently the only supported sound formats are _.mp3_ and _.wav_.
