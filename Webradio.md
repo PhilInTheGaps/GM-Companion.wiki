@@ -1,5 +1,7 @@
 This page is about the webradio feature available since Beta 3.0.
 
+_**This page is outdated! The newer version can be found [here](https://github.com/PhilInTheGaps/GM-Companion/wiki/Audio-Tool)!**_
+
 _This feature is still under development and subject to change._
 
 ---
