@@ -1,0 +1,62 @@
+# Beta 3.2
+
+- Additions
+  - Added AudioTool that combines the music, sound and radio tools of previous versions
+  - Added option to set the font and point size of notes
+  - Added loading splashscreen
+  - Added logs for easier bug fixing
+  - Added new character sheet system that replaces the old one
+  - Added "Bonus Dice" feature to the dice tool
+  - Added character sheet template feature for addons
+  - Added option to show different blog entries (All entries or only entries regarding releases)
+
+- Improvements
+  - Ubuntu 15.05 and all newer versions are now supported
+  - The program is now also available for Ubuntu i386, arm64, armhf and ppc64el systems
+  - The notes directory can now be changed
+  - Map Viewer now supports mouse dragging
+  - Improved settings.ini grouping
+  - Improved checking for updates
+  - Cleaned up UI of many tools
+
+# Beta 3.1.1
+
+- Additions
+  - Added notes rot13 encryption
+  - Added release notes
+
+- Improvements
+  - Obsolete files should now be removed when updating to a newer version
+
+- Fixes
+  - Fixed typos in german translation
+
+# Beta 3.1
+
+- Added unit converter
+- Added translation support (Currently only English and German)
+- Added grouping feature for music
+- Added a second music and sound button style
+- Added option to set the amount of generated names
+- Fixed glitchy window size on monitors smaller than full hd
+- Custom internet radio stations can now be added
+- Added Qt-StyleSheet support
+- Improved (?) UI
+- Added Settings-Window
+- Added Notes
+
+# Beta 3.0
+
+- Added rss feed from the [GM-Companion blog](https://philinthegaps.github.io/GM-Companion/)
+- Changed media control buttons to have icons instead of text
+- Moved media controls to the bottom of the screen to save space
+- Added a changelog
+- Added support for webradios
+- Added music controls when hovering icon in taskbar
+- Added name generator
+- Added character overview
+- Improved Maps-Viewer with zoom function
+- Greatly improved memory usage
+- Added function to check for updates
+- Added function to open wiki
+- Added function to report bugs
