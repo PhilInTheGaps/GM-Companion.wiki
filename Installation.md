@@ -1,27 +1,55 @@
-# Since Beta 3.0:  
+# Using an Installer or a prebuilt package
 
 ## Windows:  
 [Download](https://github.com/PhilInTheGaps/GM-Companion/releases) the version according to your system.    
-For Windows you can choose either an installer or a zip file. If you choose the installer, just follow the instructions and you should be ready to go. When choosing the archive, you simply have to unpack everything and start the program by executing GM-Companion.exe  
+For Windows you can choose either an installer or a zip file. 
+
+If you choose the installer, just follow the instructions and you should be ready to go. When choosing the archive, you simply have to unpack everything and start the program by executing GM-Companion.exe  
 
 ## Ubuntu: 
-**Disclaimer:** *I do not know if the GM-Companion runs on Debian or other Debian based distributions as I have never tested it. Theoretically it could be possible to compile and run the program even on GNU/Linux distributions that are not Debian based, as Qt5 is available for those systems as well. If anyone wants to try it, feel free to clone this repository and experiment with it!*  
-
-Beta 3.1 is available in a Launchpad repository for amd64 based Ubuntu versions since Ubuntu 16.10.  
-Beta 3.2 will be available for nearly all possible systems since Ubuntu 15.04, including amd64, i386, arm64, armhf and ppc64el.
- 
 Open a terminal and type  
+
 `sudo add-apt-repository ppa:rophil/gm-companion`  
+
 to add the repository to your system.  
 Then update the list of available software by typing  
+
 `sudo apt-get update`  
+
 and when it's done type  
+
 `sudo apt-get install gm-companion`  
+
 to install the program.
 
-# Beta 2.9.1 and earlier:
+# Building from Source Code
 
-_Using these versions is not recommended! They are not stable and sometimes require way too much memory._
+## General Instructions
 
-Since the programm is written in Java it _should_ run on every system, but it requires Oracle Java and does not work with OpenJDK. Just download and run the .jar file.  
-For Windows users a .exe file is available as well.
+### Step 1:
+
+Go to the [downloads page](https://github.com/PhilInTheGaps/GM-Companion/releases) and download the source code as an archive or clone the repository and unpack everything.
+
+### Step 2:
+
+Make sure you have [Qt5](https://www.qt.io/) installed.
+
+On Ubuntu Qt is available through the package manager and the required packages can be installed through the following console command:
+
+`sudo apt-get install qtbase5-dev qt5-default qttools5-dev qttools5-dev-tools qtmultimedia5-dev libqt5opengl5-dev qtscript5-dev libqt5webkit5-dev libqt5x11extras5-dev libqt5xmlpatterns5-dev qtdeclarative5-dev libqt5core5a libqt5multimedia5 libqt5multimedia5-plugins libqt5network5 libqt5opengl5 libqt5script5 libqt5scripttools5 libqt5sql5, libqt5webkit5 libqt5widgets5 libqt5x11extras5 libqt5xml5 libqt5xmlpatterns5 libqt5gui5`
+
+Maybe not all of them are actually required but I find it difficult to find out which packages are not necessary and those work for me...
+
+### Step 3:
+
+Go to the directory you unpacked everything into and run QMake to create a makefile.
+
+`qmake`
+
+Run make to actually build the program.
+
+`make`
+
+An executable called "gm-companion" should have been generated.
+
+**If this did not work or I got something wrong, please contact me and tell me. I am far from being an expert at this...**
