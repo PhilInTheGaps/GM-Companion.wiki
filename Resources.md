@@ -1,7 +1,9 @@
+_**Resources are disabled in Beta 3.2! They will probably be re-implemented in a future version.**_
+
 This page is about using resources to customize the "GM-Companion".
 
 Resources are background images or button icons. Currently only .jpg and .png files are supported.  
-___
+
 **Setup**
 
 Create a new folder and name it something like _Resources_, though you can choose any name you want.  
