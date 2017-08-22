@@ -1,7 +1,7 @@
 # Beta 3.2
 
 - Additions
-  - Added AudioTool that combines the music, sound and radio tools of previous versions
+  - Added [AudioTool](https://github.com/PhilInTheGaps/GM-Companion/wiki/Audio-Tool) that combines the music, sound and radio tools of previous versions
   - Added option to set the font and point size of notes
   - Added loading splashscreen
   - Added logs for easier bug fixing
