@@ -1,28 +1,25 @@
 The characters tool allows you as a gamemaster to have an overview of the player characters.  
 
-It currently offers a generic template and pre-configured systems for DSA5 (The Dark Eye) and SIFRP (A Song of Ice and Fire Roleplaying) characters.
+## General Usage
 
-Future versions will support other systems as well.
+### Creating a new Character
 
-## Character Overview
+Enter a character name and a player name, select a template and click _New Character_.
 
-All characters are displayed in a list on the left side.  
-Simply select one and all the properties will be shown.
+Templates are usually part of a system-specific addon, however you can create a new character without a template, enter some generic stuff, save it and copy the file from your characters path to _.../your-characters-path/templates_.
 
-To add a character click "Add New" and the [Character Editor](#character-editor) should open.
+That character is now available as a template the next time you open the characters tool.
 
-If you added a new character and it does not show up in the list, click "Update".
+### Editing a Character
 
-## Character Editor
+A character can be edited by selecting it in the list view and changing some stuff.
 
-Use the system combo box to change the template.
+When you are done, click _Save_.
 
-"Displayed Name" is the name seen in the list.
+## Settings
 
-"Player Name" is the name of the player the character belongs to. It will be shown in brackets behind the character name in the list.
+### (In-)Active Characters
 
-"Character Icon" allows you to copy an image of the character to the character path. It is displayed below the list when the character is selected.
+Only active characters are displayed in the characters list view.
 
-All the other fields are pretty self-explanatory.
-
-When you are done, click "Save".
+All inactive characters are ignored.
