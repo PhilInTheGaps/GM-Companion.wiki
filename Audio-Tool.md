@@ -46,3 +46,47 @@ If you want to switch to a specific song use the combo box next to the volume sl
 In list view the songs of the currently playing music list are displayed in a list view next to the element buttons. Switch to a specific song by selecting it.
 
 # Audio Editor
+
+The Audio Editor is used to create and edit projects for the [Audio Tool](#audio-tool).
+
+## Project Structure
+
+Projects consist of [categories](#categories), [scenarios](#scenarios) and [elements](#elements).
+
+If, for example, your project is named "Pen&Paper" a possible project structure could be the following:
+
+- Pen&Paper (Project Name)
+  - Fantasy (Category)
+    - Situations (Scenario)
+      - Travel (Music List)
+    - Places (Scenario)
+      - City (Music List)
+      - City (Sound List)
+      - Tavern (Music List)
+      - Tavern (Sound List)
+      - Docks (Sound List)
+    - Weather (Scenario)
+      - Rain (Sound List)
+      - Snow (Sound List)
+    - Generic Music (Scenario)
+      - Radio Rivendell (Radio)
+  - Science Fiction (Category)
+    - Some content ...
+  - Something else (Category)
+    - Also some content ...
+
+### Categories
+
+// TODO
+
+### Scenarios
+
+// TODO
+
+### Elements
+
+// TODO
+
+* Music Lists
+* Sound Lists
+* Webradios
