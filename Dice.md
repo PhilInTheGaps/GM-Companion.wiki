@@ -1,22 +1,36 @@
-This page is about the _Dice_ feature found in the _GM-Help_ Menu.  
+# Dice
 
-### Usage
+The dice tool is pretty much self-explanatory.  
+Select dice by clicking on an icon or enter a custom amount of sides in the spinbox.  
+You can also roll multiple dice at once and / or add a modifier. These modifiers can be positive or negative and are added to the resulting roll.
 
-Press a die button (D6, D20, etc.) to roll some dice.  
-The number before the "X" is the amount of dice rolled.  
-The number after the "+" is added to the result rolled.  
-The table shows the steps shows the "sub-results" of every step, while the big number in the center shows the final result after adding all dice together and adding the modifier.  
 
-_Example: 3D6+4_  
-Result: 18  
-Table:  
+## Example
+_3D6+4_  
 
-dice | roll | result
+Dice Count | Dice Sides | Modifier
 ---- | ---- | ------
-3D6 | 3 | 14
-2D6 | 5 | 11
-1D6 | 6 | 6
+3 | 6 | 4  
 
-### Custom Dice:  
-The "Add Die" button lets you add a die with the amount of sides specified through the spin box.  
-"Rest Dice" removes all your custom dice.
+Result: 18  
+
+### Detailed Information
+
+The dice tool will also display more detailed information:
+
+Roll:
+3x D6 + 4
+
+Roll 1: 3  
+Roll 2: 5  
+Roll 3: 6  
+
+Temporary Result: 14  
+Modifier: +4  
+Result: 18
+
+## Settings
+
+The dice tool can indicate criticals by displaying the result in a different color than usual (green for success, red for failure, orange for mixed result).
+
+You can enable / disable this feature and also set what kind of results should count as a crit, either min / max result or fixed values.

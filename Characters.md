@@ -1,25 +1,14 @@
-The characters tool allows you as a gamemaster to have an overview of the player characters.  
+# Characters
 
-## General Usage
+The "Characters" tool allows you to view the character sheets of your players.  
+Unlike in the beta versions the tool now only displays images of the character sheets.
 
-### Creating a new Character
+## Adding Characters
 
-Enter a character name and a player name, select a template and click _New Character_.
+Go to the _"Characters"_ directory. (By default _/your/home/**.gm-companion/characters**)_
 
-Templates are usually part of a system-specific addon, however you can create a new character without a template, enter some generic stuff, save it and copy the file from your characters path to _.../your-characters-path/templates_.
+Create a new folder with the name of the character you want to add, for example: _Frank Lightspeed_
 
-That character is now available as a template the next time you open the characters tool.
+Copy images of the character sheet pages to that folder and give them  descriptive names. An example could be _1 - Skills_, _2 - Equipment_ ...
 
-### Editing a Character
-
-A character can be edited by selecting it in the list view and changing some stuff.
-
-When you are done, click _Save_.
-
-## Settings
-
-### (In-)Active Characters
-
-Only active characters are displayed in the characters list view.
-
-All inactive characters are ignored.
+I recomment putting the page numbers first because inside the character tool the pages will be sorted in alphabetical order.

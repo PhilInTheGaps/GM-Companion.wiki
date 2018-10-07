@@ -1,9 +1,11 @@
+# Name Generator
+
 ## Usage
 
 As the name suggests, the "Name Generator" lets you generate some names for characters.
 
-To generate them use the spin box to set the amount of names to be generated. (Default value is 10)  
-Click the _Male_ or _Female_ button next to the name of the category you want to generate names from.  
+To generate them use the spin box to set the amount of names to be generated. (Default value is 15)  
+Select a category, click the button for the type name you want to generate.  
 Done.
 
 To generate new names click the button again.
@@ -17,9 +19,9 @@ Names are placed in categories, the default one being _Generic_.
 If you want to create a new category simply create a new folder in the _names_ subfolder.  
 Inside that folder create another one for the type of names you want to add.  
 
-Example:  
+**Example:**  
 For this example we will create a new category and name it "Example".  
-Now we have the following directories: _/gm-companion/names/Example_.  
+Now we have the following directories: _/.gm-companion/names/Example_.  
 We now want to add a name generator for dwarf names and to do that we create a new folder "Dwarves".  
 We need to create 3 textfiles in the _Example/Dwarves_ folder:  
 * _male.txt_

@@ -1,25 +1,24 @@
 # Welcome to the "GM-Companion Wiki"!
 
-The "GM-Companion" is a tool for the gamemaster of a tabletop rpg session.
+The "GM-Companion" is a tool for rpg gamemasters.
 
 **[Official Website](https://gm-companion.github.io)**  
 
 **Features:**
-* Playing music and sounds according to the situation
-* Playing music from a webradio
-* Dice rolling
-* Name Generator
-* Character Overview
-* Map viewer
-* Notes
-* Unit Converter
-* Addons for specific RPG systems
+* Play audio that fits the current scene
+    * Music Lists
+    * Ambient Sounds
+    * Webradios
+    * Spotify Playlists (_Experimental_)
+* View maps
+* Roll dice
+* Keep track of the fight with the combat tracker
+* Create shops for the players
+* View the player's character sheet
+* Generate names for NPCs
+* Write notes
+* Convert units
 
-[Installation](https://github.com/PhilInTheGaps/GM-Companion/wiki/installation)  
 [Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)
 
-[Changelog](https://github.com/PhilInTheGaps/GM-Companion/wiki/changelog)  
-[Upcoming Features](https://github.com/PhilInTheGaps/GM-Companion/wiki/upcoming)  
-
-
-For more detailed information, please use the sidebar.
+[Changelog](https://github.com/PhilInTheGaps/GM-Companion/wiki/changelog)
