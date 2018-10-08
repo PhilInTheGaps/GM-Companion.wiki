@@ -21,4 +21,4 @@ The "GM-Companion" is a tool for rpg gamemasters.
 
 [Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)
 
-[Changelog](https://github.com/PhilInTheGaps/GM-Companion/wiki/changelog)
+[Changelog](https://github.com/PhilInTheGaps/GM-Companion/wiki/Changelog)
