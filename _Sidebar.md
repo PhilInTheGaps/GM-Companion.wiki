@@ -1,6 +1,4 @@
-**[Home](https://github.com/PhilInTheGaps/GM-Companion/wiki)**
-
-**[Installation](https://github.com/PhilInTheGaps/GM-Companion/wiki/Installation)**  
+**[Home](https://github.com/PhilInTheGaps/GM-Companion/wiki)** 
 
 **Features:**
 * **[Audio](https://github.com/PhilInTheGaps/GM-Companion/wiki/Audio-Tool)**  
@@ -21,3 +19,4 @@
 **[Settings](https://github.com/PhilInTheGaps/GM-Companion/wiki/Settings)**
 
 **[Downloads](https://github.com/PhilInTheGaps/GM-Companion/releases)**
+**[Changelog](https://github.com/PhilInTheGaps/GM-Companion/wiki/Changelog)**

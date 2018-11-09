@@ -1,5 +1,15 @@
 # Changelog
 
+## Release 1.0.1
+- **Additions**
+	- Added alternative menu style
+	
+- **Improvements**
+	- Moved volume sliders into popup box and made them larger
+	
+- **Fixes**
+	- Fixed invisible icons
+
 ## Release 1.0
 
 - **Additions**

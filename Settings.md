@@ -9,6 +9,8 @@ The following languages are currently available:
  - English
  - German
 
+The alternative menu option shrinks the sidebar menu to icons-only mode.
+
 ### Updates
 
 If you enable "Automatically check for updates" you will be notified at prgram start when an update is available.
