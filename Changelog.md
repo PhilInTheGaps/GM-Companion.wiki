@@ -1,5 +1,21 @@
 # Changelog
 
+## Release 1.0.2
+- **Additions**
+	- Added audio cover art showcase
+
+- **Improvements**
+	- Audio Editor: When a new path for a missing file was set and the file was found, automatically try this new path with all other missing files
+	- Audio Player: Sound playlists are now automatically removed when they have finished
+	- Audio Player: Audio element button size is now dynamic and a full row fills all the available space
+	- Audio Player: Improved performance
+	- Spotify: Auth process is now done in WebEngineView instead of the default web browser
+		
+- **Fixes**
+	- Fixed Spotify playlists not clearing when changing projects in audio editor
+	- Fixed audio volume scale
+	- Fixed radios crashing on Linux
+
 ## Release 1.0.1
 - **Additions**
 	- Added alternative menu style
